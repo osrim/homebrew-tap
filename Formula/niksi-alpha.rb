@@ -1,28 +1,28 @@
 class NiksiAlpha < Formula
   desc "Install, review, and share agent skills (alpha channel)"
   homepage "https://github.com/osrim/niksi"
-  version "0.5.1"
+  version "0.5.2"
   license "MIT"
 
   depends_on "git"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/osrim/niksi/releases/download/v0.5.1/niksi-darwin-arm64.tar.gz"
-      sha256 "15eb7ec58be70aa389e9512d26a2abc4ec6f446d0fd74b3a2eea33a9e8ef9285"
+      url "https://github.com/osrim/niksi/releases/download/v0.5.2/niksi-darwin-arm64.tar.gz"
+      sha256 "6a47606f424026b026cd69ae065947badae54b100a7781e6e47e08ad89da8765"
     else
-      url "https://github.com/osrim/niksi/releases/download/v0.5.1/niksi-darwin-x64.tar.gz"
-      sha256 "7d1f303f22eeb4559207e993eec3fbba363f3b1cbbc4846e5991bd24ce0740ba"
+      url "https://github.com/osrim/niksi/releases/download/v0.5.2/niksi-darwin-x64.tar.gz"
+      sha256 "c869cbf241deb0d9570a3b5e3febcec210e4a528994e111674d3e8beb91f64b1"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/osrim/niksi/releases/download/v0.5.1/niksi-linux-arm64.tar.gz"
-      sha256 "52de5f9bf4debe2e6b47c1078c802ba2ec5e8d75c19cb87457ed58e734ef09bd"
+      url "https://github.com/osrim/niksi/releases/download/v0.5.2/niksi-linux-arm64.tar.gz"
+      sha256 "7f76790da1a5787fbe8c71678ea03bb2de184830d8f5f596d451389dfc8a487a"
     else
-      url "https://github.com/osrim/niksi/releases/download/v0.5.1/niksi-linux-x64.tar.gz"
-      sha256 "ea63d9a1900f08dc1a6f058850d4560ad0fb4dd0a35951806fefb30e636d7e8a"
+      url "https://github.com/osrim/niksi/releases/download/v0.5.2/niksi-linux-x64.tar.gz"
+      sha256 "485818b888180ce5964fc73c8ede7c13009ab51f110cd9f70d972e962b168eb3"
     end
   end
 
