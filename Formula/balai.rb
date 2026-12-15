@@ -5,11 +5,11 @@ class Balai < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/osrim/balai/releases/download/v0.2.0/balai-aarch64-apple-darwin.tar.gz"
-      sha256 "58b88536ebb42c668e7a40fd9def2d970d97aa7b9bc82467ba5ab3ca2ccb7e01"
+      url "https://github.com/osrim/balai/releases/download/v0.3.0/balai-aarch64-apple-darwin.tar.gz"
+      sha256 "ae6070067aae010082bec58690dc537f5f3e8e29a4bccccff61b3ac3f968b665"
     else
-      url "https://github.com/osrim/balai/releases/download/v0.2.0/balai-x86_64-apple-darwin.tar.gz"
-      sha256 "02805e028932aee33414b9e62affd368b2ef5663821544cc8e2948eb2f393370"
+      url "https://github.com/osrim/balai/releases/download/v0.3.0/balai-x86_64-apple-darwin.tar.gz"
+      sha256 "96b3ce8b57618183c90a0fc430449a54505be6954b287e1013b2f3b8980bcb6f"
     end
   end
 
